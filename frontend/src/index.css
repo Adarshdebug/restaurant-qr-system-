@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0f172a;
+}
+
+.page-gradient {
+  background: radial-gradient(circle at 20% 10%, #fff1e6 0%, #fff7ed 30%, #f8fafc 70%);
+}
